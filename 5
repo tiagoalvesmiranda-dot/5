@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Criar Usuário</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      text-align: center;
+      padding-top: 50px;
+    }
+    input, button {
+      padding: 10px;
+      font-size: 16px;
+      margin: 5px;
+    }
+    #resultado {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Cadastro de Usuário</h1>
+  <input type="text" id="nomeInput" placeholder="Nome">
+  <input type="number" id="idadeInput" placeholder="Idade">
+  <button onclick="criarUsuario()">Criar Usuário</button>
+
+  <div id="resultado"></div>
+
+  <script>
+    function criarUsuario() {
+      const nome = document.getElementById('nomeInput').value;
+      const idade = parseInt(document.getElementById('idadeInput').value);
+
+      const usuario = {
+        nome: nome,
+        idade: idade
+      };
+
+      document.getElementById('resultado').textContent =
+        `Usuário criado: Nome - ${usuario.nome}, Idade - ${usuario.idade}`;
+    }
+  </script>
+
+</body>
+</html>
